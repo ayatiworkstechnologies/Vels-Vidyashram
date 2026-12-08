@@ -49,7 +49,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="text-lg font-bold text-gray-900 mb-1 font-primary">Phone</h4>
-                    <p className="text-gray-600 text-sm font-medium hover:text-primary transition cursor-pointer font-secondary">9941636231</p>
+                    {/* <p className="text-gray-600 text-sm font-medium hover:text-primary transition cursor-pointer font-secondary">9941636231</p> */}
                     <p className="text-gray-600 text-sm font-medium hover:text-primary transition cursor-pointer font-secondary">7824830871</p>
                   </div>
                 </div>

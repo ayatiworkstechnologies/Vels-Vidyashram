@@ -16,9 +16,15 @@ const VIDEO_DATA = {
   videosByYear: {
     "2026 - 2027": [
         {
+        id: 16,
+        title: "November Glimpses",
+        thumbnail: "/dargaroad/thumbnail/nov.jpg",
+        videoUrl: "https://www.youtube.com/embed/T-swHEdXmHw?si=Q_iykttYWkGGcIuO"
+      },
+        {
         id: 15,
         title: "RANG RAAS DANDIYA 2026",
-        thumbnail: "/dargaroad/thumbnail/thumb-15.jpg",
+        thumbnail: "/dargaroad/thumbnail/rang.jpg",
         videoUrl: "https://www.youtube.com/embed/0XCkUYYxTZM?si=uFeg7OrlKImcxkNE"
       },
       {

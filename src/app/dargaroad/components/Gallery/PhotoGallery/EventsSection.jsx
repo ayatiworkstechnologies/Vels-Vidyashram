@@ -7,6 +7,19 @@ const EVENTS_DATA = {
   years: ['2026-2027', '2025-2026', '2024-2025'],
   eventsByYear: {
     '2026-2027': [
+        {
+      title: "AARAMBH 2026 @ VELS – A New Beginning!",
+      id: 21,
+      images: [ 
+        "/dargaroad/events/aara-1.jpeg", 
+        "/dargaroad/events/aara-2.jpeg",
+        "/dargaroad/events/aara-3.jpeg",
+        "/dargaroad/events/aara-4.jpeg",
+        "/dargaroad/events/aara-5.jpeg",
+        "/dargaroad/events/aara-6.jpeg",
+
+      ],
+    },
 
       {
       title: "GRADE I & II - TERMINAL 1 EXAM - PROFICIENCY CERTIFICATE HOLDERS",

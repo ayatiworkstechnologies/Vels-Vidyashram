@@ -518,21 +518,20 @@ const AWARDS_DATA = {
   ],
 };
 
+const createInitialCarouselStates = () => {
+  const states = {};
+  AWARDS_DATA.awards.forEach((award) => {
+    if (award.images.length > 1) {
+      states[award.id] = 0;
+    }
+  });
+  return states;
+};
+
 export default function AwardSection() {
-  const [carouselStates, setCarouselStates] = useState({});
+  const [carouselStates, setCarouselStates] = useState(createInitialCarouselStates);
   const [selectedIndex, setSelectedIndex] = useState(null);
   const [activeImages, setActiveImages] = useState([]);
-
-  // Initialize carousel states
-  useEffect(() => {
-    const states = {};
-    AWARDS_DATA.awards.forEach((award) => {
-      if (award.images.length > 1) {
-        states[award.id] = 0;
-      }
-    });
-    setCarouselStates(states);
-  }, []);
 
   // Auto-advance carousels
   useEffect(() => {

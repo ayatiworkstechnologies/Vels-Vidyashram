@@ -7,6 +7,44 @@ const EVENTS_DATA = {
   years: ['2026-2027', '2025-2026', '2024-2025'],
   eventsByYear: {
     '2026-2027': [
+      {
+      title: "NSS UNIT INAUGURATION",
+      id: 22,
+      images: [ 
+        "/dargaroad/events/nss-1.jpeg", 
+        "/dargaroad/events/nss-2.jpeg",
+        "/dargaroad/events/nss-3.jpeg",
+        "/dargaroad/events/nss-4.jpeg",
+        "/dargaroad/events/nss-5.jpeg",
+        "/dargaroad/events/nss-6.jpeg",
+        "/dargaroad/events/nss-7.jpeg",
+        "/dargaroad/events/nss-8.jpeg",
+
+      ],
+    },
+    {
+      title: "RIDS CULMINATION - Heritage to Harmony",
+      id: 23,
+      images: [ 
+        "/dargaroad/events/rid-1.jpeg", 
+        "/dargaroad/events/rid-2.jpeg",
+        "/dargaroad/events/rid-3.jpeg",
+        "/dargaroad/events/rid-4.jpeg",
+        "/dargaroad/events/rid-5.jpeg",
+        "/dargaroad/events/rid-6.jpeg",
+        "/dargaroad/events/rid-7.jpeg",
+        "/dargaroad/events/rid-8.jpeg",
+        "/dargaroad/events/rid-9.jpeg",
+        "/dargaroad/events/rid-10.jpeg",
+        "/dargaroad/events/rid-11.jpeg",
+        "/dargaroad/events/rid-12.jpeg",
+        "/dargaroad/events/rid-13.jpeg",
+        "/dargaroad/events/rid-14.jpeg",
+        "/dargaroad/events/rid-15.jpeg",
+        "/dargaroad/events/rid-16.jpeg",
+
+      ],
+    },
         {
       title: "AARAMBH 2026 @ VELS – A New Beginning!",
       id: 21,
@@ -642,25 +680,25 @@ const EVENTS_DATA = {
   }
 };
 
+const createInitialCarouselStates = () => {
+  const states = {};
+  Object.values(EVENTS_DATA.eventsByYear).forEach((yearEvents) => {
+    yearEvents.forEach((event) => {
+      if (event.images && event.images.length > 1) {
+        states[event.id] = 0;
+      }
+    });
+  });
+  return states;
+};
+
 export default function EventsSection() {
   const [selectedYear, setSelectedYear] = useState("2026-2027");
   const [selectedIndex, setSelectedIndex] = useState(null);
-  const [carouselStates, setCarouselStates] = useState({});
+  const [carouselStates, setCarouselStates] = useState(createInitialCarouselStates);
   const [activeEventImages, setActiveEventImages] = useState([]);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   const dropdownRef = useRef(null);
-
-  useEffect(() => {
-    const states = {};
-    Object.values(EVENTS_DATA.eventsByYear).forEach((yearEvents) => {
-      yearEvents.forEach((event) => {
-        if (event.images && event.images.length > 1) {
-          states[event.id] = 0;
-        }
-      });
-    });
-    setCarouselStates(states);
-  }, []);
 
   useEffect(() => {
     const interval = setInterval(() => {
